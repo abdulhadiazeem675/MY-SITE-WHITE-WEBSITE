@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>smooth top-to-bottom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nav">
+        <a href="#home" class="logo">MySite</a>
+        <nav>
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="feature">feature</a>
+            <a href="contact">contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="panel hero">
+            <div class="wrap">
+                <h1>top to bottom animation</h1>
+                <p>when you scroll,each section will softly apear one by one</p>
+                <a class="btn" href="#about">start ↓</a>
+            </div>
+
+        </section>
+
+        <section id="about" class="panel">
+            <div class="wrap">
+                <h2>about</h2>
+                <p>
+                    this page vertical of css<em>scroll snap</em>use in css,reason 
+                    is section is lock tke screen neetly.
+                </p>
+
+            </div>
+        </section>
+
+        <section id="panel" class="panel">
+            <div class="wrap grid">
+                <div class="card">
+                    <h3>fast</h3>
+                    <p>pure html+css,only light weight.</p>
+                </div>
+                <div class="card">
+                    <h3>smooth</h3>
+                    <p>modern layout,mobile friendly</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="panel">
+            <div class="wrap">
+                <h2>contact</h2>
+                <form class="form">
+                    <lable>
+                        name
+                        <input type="text" place holder="your name"/>
+                    </lable>
+                    <lable>
+                        email
+                        <input type="email"place holder="you@example.com"/>
+                    </lable>
+                    <lable>
+                        message
+                        <textarea rows="4"place holder="wrire something"></textarea> 
+                    </lable>
+                    <button class="btn" type="submit">send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <small>© 2025 my site .all right reserved </small>
+    </footer>
+</body>
+</html>
